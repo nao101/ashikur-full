@@ -1,0 +1,192 @@
+/* Mobile Responsive */
+@media (min-width: 700px) and (max-width: 991px) {
+    .main-title { font-size: 42px; }
+    nav {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    }
+    .about-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+    .about-content-wrapper {
+        padding-left: 0;
+        margin-top: 40px;
+    }
+    .about-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .about-img-container {
+        max-width: 300px;
+    }
+    .green-circle-accent {
+        width: 120px;
+        height: 120px;
+    
+    }
+    about-section {
+        background: #FFD93D; /* Solid yellow on smaller screens */
+        text-align: center;
+        padding: 60px 0;
+    }
+    .about-text {
+        margin: 0 auto 30px;
+    }
+    .about-img-wrapper {
+        max-width: 300px;
+        margin-bottom: 40px;
+    }
+}
+@media (max-width: 699px) {
+    .main-title { font-size: 32px; }
+    nav {
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    }
+    .about-section {
+        padding: 40px 0;
+        text-align: center;
+    }
+    .about-content-wrapper {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+    .about-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .about-img-container {
+        max-width: 250px;
+    }
+    .green-circle-accent {
+        width: 100px;
+        height: 100px;
+    
+    }
+    about-section {
+        background: #FFD93D; 
+        text-align: center;
+        padding: 40px 0;
+    }
+    .about-text {
+        margin: 0 auto 20px;
+    }
+    .about-img-wrapper {
+        max-width: 250px;
+        margin-bottom: 30px;
+    }
+}
+    .service-card {
+        width: 100%; 
+        height: auto;
+        min-height: 367px;
+    }
+ .project-card-wrapper {
+        height: auto;
+        padding: 40px 20px;
+    }
+    .project-title {
+        font-size: 32px;
+        margin-top: 30px;
+    }
+    .project-info {
+        padding-left: 0;
+        text-align: center;
+    }
+   .help-container {
+        height: auto;
+        padding: 30px 15px;
+    }
+    .help-title {
+        font-size: 34px;
+        text-align: center;
+    }
+    .help-description {
+        text-align: center;
+        margin: 0 auto 30px;
+    }
+    .stat-group {
+        justify-content: center;
+    }
+
+    .experience-row {
+        grid-template-columns: 1fr;
+        padding-left: 60px;
+        margin-bottom: 50px;
+    }
+    .timeline-main-asset {
+        left: 20px;
+        transform: none;
+        height: auto;
+        max-height: 100%;
+    }
+    .exp-left {
+        text-align: left;
+        padding-right: 0;
+        margin-bottom: 10px;
+    }
+    .exp-right {
+        padding-left: 0;
+    }
+
+    .expert-content { text-align: center; margin-bottom: 50px; }
+    .expert-text { margin: 0 auto 20px; }
+    .skills-container { margin: 0 auto; max-width: 342px; }
+
+    .services-grid {
+        flex-direction: column;
+    }
+    .service-card {
+        width: 100% !important;
+        max-width: 350px;
+        height: auto !important;
+    }
+
+    .feedback-content-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+    .feedback-image-box {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 400px;
+    }
+    .client-asset {
+        width: 100%;
+        height: auto;
+    }
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+    .blog-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .blog-img-box {
+        width: 100%;
+        max-width: 260px;
+    }
+    .blog-meta {
+        justify-content: center;
+    }
+    .newsletter-card {
+        width: 100%;
+        height: auto;
+        padding: 60px 20px;
+        text-align: center;
+        border-radius: 30px;
+    }
+    .newsletter-form {
+        width: 100%;
+        max-width: 455px;
+        margin-top: 30px;
+       
+    }
+    .footer-cta-title {
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .footer-contact-info {
+        align-items: center !important;
+        text-align: center;
+    }
